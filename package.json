@@ -1,0 +1,51 @@
+{
+  "name": "@zyaillc/geo-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & GitHub Action to audit AI crawler access (robots.txt), llms.txt, no-JS HTML readability, canonical/hreflang, JSON-LD, and sitemaps for GEO & AEO.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ZY AI LLC <contact@z-y.ai> (https://z-y.ai)",
+  "homepage": "https://geo.z-y.ai/method",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZYAILLC/geo-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZYAILLC/geo-lint/issues"
+  },
+  "keywords": [
+    "geo",
+    "aeo",
+    "seo",
+    "llms-txt",
+    "robots-txt",
+    "ai-search",
+    "ai-crawler",
+    "json-ld",
+    "structured-data",
+    "cli",
+    "github-action"
+  ],
+  "bin": {
+    "geo-lint": "./bin/geo-lint.mjs"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "lint:self": "node ./bin/geo-lint.mjs https://z-y.ai"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "LICENSE",
+    "README.md",
+    "README-zh.md"
+  ]
+}
